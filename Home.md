@@ -1,9 +1,9 @@
 **LAB 1 REPORT**					
                                                                                              
-                                                                            16292907 K.SRI SAI NIKHIL
+                                                                      16292907 K.SRI SAI NIKHIL
 
 
-								            16293133 G.AVINASH
+						                      16293133 G.AVINASH
 **GITHUB INSTALLATION:**
 
 ![](https://github.com/SriSaiNikhilKantipudi/LabAssig1/blob/master/images/Github.PNG)
